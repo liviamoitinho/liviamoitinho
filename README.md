@@ -1,16 +1,17 @@
-## Hi there 👋
+<h1 align="center">Olá, eu sou a Lívia 👋</h1>
 
-<!--
-**liviamoitinho/liviamoitinho** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  👨‍💻 Estagiária | 🎓 Estudante de Engenharia de Controle e Automação | 🌎 Explorando o mundo da tecnologia
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## ✨ Um pouco sobre mim:
+- 🎯 **Atualmente** sou estagiária do Programa de Novos Talentos da Cadmus
+- 🧠 **Aprimorando meus conhecimentos** em automação, RPA, programação, IA, gestão, processos e dados
+- 🌍 **Localização:** São Paulo
+- 📫 **Contato:** www.linkedin.com/in/lívia-rangel-moitinho
+
+---
+
+⭐️ Obrigada por visitar meu perfil! Se quiser trocar ideias ou colaborar em projetos, estou por aqui!
